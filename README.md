@@ -30,11 +30,11 @@ Install DigiKeyboard library via Arduino IDE Library Manager.
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/ishantia/DigiSparkKeyboardAutomation.git
+git clone https://github.com/ishantia/WindowsCrash.git
 ```
 
 2. **Open in Arduino IDE:**
-- Open `KeyboardAutomation.ino`
+- Open `main.ino`
 
 3. **Select Board:**
 - Tools → Board → Digispark (Default - 16.5 MHz)
@@ -55,10 +55,6 @@ git clone https://github.com/ishantia/DigiSparkKeyboardAutomation.git
 - Understand what each line in the code does before running
 
 ---
-
-## 🌍 Languages Supported
-
-- English 🇬🇧
 
 > Educational purpose only. Modify the code to experiment with safe keyboard automation.
 
